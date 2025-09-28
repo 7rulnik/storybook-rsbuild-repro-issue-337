@@ -6,7 +6,11 @@ export default defineConfig({
 
   tools: {
     rspack: (config) => {
-      const newConfig = { ...config, plugins: [...config.plugins] };
+      const newConfig = {
+        ...config,
+        module: {...config.module}, // works fine
+        plugins: [...config.plugins] // triggers error
+      };
 
       return newConfig;
     },
