@@ -1,0 +1,19 @@
+{
+  "name": "storybook-rsbuild-repro-issue-337",
+  "packageManager": "yarn@4.10.3",
+  "devDependencies": {
+    "@rsbuild/core": "^1.5.12",
+    "@rsbuild/plugin-react": "^1.4.1",
+    "prop-types": "^15.8.1",
+    "storybook": "^9.1.8",
+    "storybook-react-rsbuild": "^2.1.2"
+  },
+  "resolutions": {
+    "@rspack/core": "1.5.7",
+    "@rspack/cli": "1.5.7"
+  },
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  }
+}
